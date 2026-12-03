@@ -1,0 +1,16 @@
+أطلس الأعلام — مصادر البطاقات التعريفية
+
+السكان: World Bank Open Data، المؤشر SP.POP.TOTL. أحدث قيمة متاحة في البيانات بين 2020 و2025. تقديرات Natural Earth عند غياب قيمة من البنك الدولي. السنة معروضة داخل البطاقة.
+https://data.worldbank.org/indicator/SP.POP.TOTL
+https://www.naturalearthdata.com/
+
+المساحة: قاعدة بيانات البلدان mledoze/countries (Open Database License 1.0).
+https://github.com/mledoze/countries
+https://opendatacommons.org/licenses/odbl/1-0/
+
+العواصم والخطوط الحدودية: Geography Tools / Natural Earth. الخرائط مبسّطة للتعريف بشكل الدولة.
+https://github.com/SampleSize1/Geography-Tools
+https://www.naturalearthdata.com/
+
+فلسطين التاريخية: تمثيل تقريبي قبل 1948 باستخدام الحدود الخارجية المتاحة في بيانات الأطلس، مع إزالة الخطوط الداخلية. لمراجعة خريطة حدود الانتداب، انظر الملحق الثاني من تقرير الأمم المتحدة:
+https://www.un.org/unispal/wp-content/uploads/2023/12/the-status-of-jerusalem-1981-eng.pdf
